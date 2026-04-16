@@ -30,8 +30,8 @@ class CameraModel(BaseModel):
 
 class Settings(BaseSettings):
     FPS: int = 140
-    SCREEN: Tuple[int, int] = (480, 270)
-    GPU: bool = False
+    SCREEN: Tuple[int, int] = (1920, 1080)
+    GPU: bool = True
     RUN: bool = True
     CAMERA: CameraModel = CameraModel()
     # pg.FULLSCREEN | pg.WINDOWMINIMIZED
